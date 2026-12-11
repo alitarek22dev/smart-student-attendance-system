@@ -39,7 +39,7 @@ I built the Flutter mobile client end to end: the admin and student interfaces, 
 
 ## Screenshots
 
-Twelve screens from the app are collected in the project sheet: [Ali Tarek Abo Ghanima - Graduation Project.pdf](Ali%20Tarek%20Abo%20Ghanima%20-%20Graduation%20Project.pdf)
+Twelve screens from the app are collected in the project sheet: [Graduation Project.pdf](Graduation%20Project.pdf)
 
 ## About
 
